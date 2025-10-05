@@ -1,0 +1,11 @@
+:root{
+  --primary: #11A4E5;  /* blue from logo */
+  --primary-600: #0E8EC8;
+  --accent: #0FD1F2;
+  --dark: #0F1115;
+  --muted: #6B7280;
+  --bg: #ffffff;
+  --card: #f7f9fb;
+  --radius: 16px;
+  --shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
